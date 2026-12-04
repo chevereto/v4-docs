@@ -59,6 +59,14 @@ module.exports = {
                 { text: 'Admin manual', link: 'https://v4-admin.chevereto.com/' },
                 { text: 'User manual', link: 'https://v4-user.chevereto.com/' },
               ]
+            },
+            {
+              text: 'V4',
+              ariaLabel: 'Documentation Versions',
+              items: [
+                { text: 'V5 docs', link: 'https://v5-docs.chevereto.com' },
+                { text: 'V3 docs', link: 'https://v3-docs.chevereto.com' },
+              ]
             }
           ]
     },
